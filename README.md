@@ -6,7 +6,7 @@ network and every Blender scene as a script, and nobody opened either applicatio
 engine and no generative video: what you see is grown or simulated by script, baked to compact files, and drawn on
 your own GPU by three.js.
 
-**▶ Try the live demos: [metavert.io/houdini-blender-threejs-webgpu.html](https://metavert.io/houdini-blender-threejs-webgpu.html)**
+**▶ Try the live demos: [ericeisaman/houdini-blender-threejs-webgpu.html](https://ericeisaman/houdini-blender-threejs-webgpu.html)**
 (needs WebGPU: current Chrome or Edge, or Safari 26 and later)
 
 https://github.com/user-attachments/assets/72b1647d-0451-46e0-9f30-ce6ea58b1f5b
@@ -22,12 +22,12 @@ Both films were captured frame by frame from the running pages. What the garden 
 
 | | Demo | Houdini | Blender | Browser |
 |---|---|---|---|---|
-| <a href="https://metavert.io/assets/houdini-webgpu/garden.html"><img src="docs/images/garden.jpg" alt="Japanese garden" width="240"></a> | **[A garden to walk around in](https://metavert.io/assets/houdini-webgpu/garden.html)** | Every tree grown branch by branch; 5,300 pebbles settled with the Bullet solver; the stream solved as shallow water over those very stones | Leaves, needles, blossom and bare twigs rendered into atlases; bark, moss and gravel tiles; lantern, bridge, koi and birds | Wind in every branch, a live pond with a mirror, seasons, weather and time of day; walking and clicks tested against 644,000 real triangles; a heron and birds on inverse kinematics; a camera tour on a spline |
-| <a href="https://metavert.io/assets/houdini-webgpu/wind.html"><img src="docs/images/wind.jpg" alt="Wind" width="240"></a> | **[Baked wind, live particles](https://metavert.io/assets/houdini-webgpu/wind.html)** | Pyro solve past a sculpture; the velocity field is baked to a 3D texture | Sculpture and plinth, baked shadowing | 1.5 million particles carried through the field by a compute shader |
-| <a href="https://metavert.io/assets/houdini-webgpu/destruction.html"><img src="docs/images/destruction.jpg" alt="Destruction" width="240"></a> | **[Scrubbable destruction](https://metavert.io/assets/houdini-webgpu/destruction.html)** | Fracture and Bullet rigid bodies; 4,369 pieces baked frame by frame | A Doric temple porch of 359 stones | The vertex shader places every piece, so time is a slider that runs both ways |
-| <a href="https://metavert.io/assets/houdini-webgpu/growth.html"><img src="docs/images/growth.jpg" alt="Growth" width="240"></a> | **[Something that grows](https://metavert.io/assets/houdini-webgpu/growth.html)** | Thousands of shortest paths over a surface, merging like rivers, with arrival times | Sculpture, blossom and plinth | Tube geometry revealed by arrival time, with depth of field and bloom |
-| <a href="https://metavert.io/assets/houdini-webgpu/erosion.html"><img src="docs/images/erosion.jpg" alt="Erosion" width="240"></a> | **[Eroded world](https://metavert.io/assets/houdini-webgpu/erosion.html)** | Hydraulic and thermal erosion of a heightfield, plus a flow field | Golden-hour light baked in Cycles; 158,000 trees scattered from Houdini's maps | Half a million raindrops follow the flow field into rivers and lakes |
-| <a href="https://metavert.io/assets/houdini-webgpu/sand.html"><img src="docs/images/sand.jpg" alt="Sand" width="240"></a> | **[Sand figure](https://metavert.io/assets/houdini-webgpu/sand.html)** | A figure filled with 126,000 material points and collapsed with the MPM solver | The standing figure, built from a skeleton | About a million grains, lit and shadowed live; drag through them |
+| <a href="https://ericeisaman/assets/houdini-webgpu/garden.html"><img src="docs/images/garden.jpg" alt="Japanese garden" width="240"></a> | **[A garden to walk around in](https://ericeisaman/assets/houdini-webgpu/garden.html)** | Every tree grown branch by branch; 5,300 pebbles settled with the Bullet solver; the stream solved as shallow water over those very stones | Leaves, needles, blossom and bare twigs rendered into atlases; bark, moss and gravel tiles; lantern, bridge, koi and birds | Wind in every branch, a live pond with a mirror, seasons, weather and time of day; walking and clicks tested against 644,000 real triangles; a heron and birds on inverse kinematics; a camera tour on a spline |
+| <a href="https://ericeisaman/assets/houdini-webgpu/wind.html"><img src="docs/images/wind.jpg" alt="Wind" width="240"></a> | **[Baked wind, live particles](https://ericeisaman/assets/houdini-webgpu/wind.html)** | Pyro solve past a sculpture; the velocity field is baked to a 3D texture | Sculpture and plinth, baked shadowing | 1.5 million particles carried through the field by a compute shader |
+| <a href="https://ericeisaman/assets/houdini-webgpu/destruction.html"><img src="docs/images/destruction.jpg" alt="Destruction" width="240"></a> | **[Scrubbable destruction](https://ericeisaman/assets/houdini-webgpu/destruction.html)** | Fracture and Bullet rigid bodies; 4,369 pieces baked frame by frame | A Doric temple porch of 359 stones | The vertex shader places every piece, so time is a slider that runs both ways |
+| <a href="https://ericeisaman/assets/houdini-webgpu/growth.html"><img src="docs/images/growth.jpg" alt="Growth" width="240"></a> | **[Something that grows](https://ericeisaman/assets/houdini-webgpu/growth.html)** | Thousands of shortest paths over a surface, merging like rivers, with arrival times | Sculpture, blossom and plinth | Tube geometry revealed by arrival time, with depth of field and bloom |
+| <a href="https://ericeisaman/assets/houdini-webgpu/erosion.html"><img src="docs/images/erosion.jpg" alt="Erosion" width="240"></a> | **[Eroded world](https://ericeisaman/assets/houdini-webgpu/erosion.html)** | Hydraulic and thermal erosion of a heightfield, plus a flow field | Golden-hour light baked in Cycles; 158,000 trees scattered from Houdini's maps | Half a million raindrops follow the flow field into rivers and lakes |
+| <a href="https://ericeisaman/assets/houdini-webgpu/sand.html"><img src="docs/images/sand.jpg" alt="Sand" width="240"></a> | **[Sand figure](https://ericeisaman/assets/houdini-webgpu/sand.html)** | A figure filled with 126,000 material points and collapsed with the MPM solver | The standing figure, built from a skeleton | About a million grains, lit and shadowed live; drag through them |
 
 ## How it works
 
@@ -295,5 +295,5 @@ If you want to use simulation output commercially, rebuild it with a Houdini lic
 
 ## More
 
-- The write-up: [Meditations on Tech](https://meditations.metavert.io/) by Jon Radoff
-- Live demos: [metavert.io/houdini-blender-threejs-webgpu.html](https://metavert.io/houdini-blender-threejs-webgpu.html)
+- The write-up: [Meditations on Tech](https://meditations.ericeisaman/) by Jon Radoff
+- Live demos: [ericeisaman/houdini-blender-threejs-webgpu.html](https://ericeisaman/houdini-blender-threejs-webgpu.html)

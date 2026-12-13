@@ -55,9 +55,9 @@
   var cfg = DEMOS[demo];
   if (!cfg || /[?&]shot\b/.test(location.search)) return;
 
-  // The index lives on metavert.io when deployed; next to the demos when run locally.
+  // The index lives on ericeisaman when deployed; next to the demos when run locally.
   var deployed = /(^|\.)metavert\.io$/.test(location.hostname);
-  var INDEX = deployed ? 'https://metavert.io/houdini-blender-threejs-webgpu.html' : './';
+  var INDEX = deployed ? 'https://ericeisaman/houdini-blender-threejs-webgpu.html' : './';
 
   var css = document.createElement('style');
   css.textContent =
@@ -80,7 +80,7 @@
 
   function el(html) { var d = document.createElement('div'); d.innerHTML = html; return d.firstElementChild; }
 
-  var crumb = el('<nav id="hb-crumb" class="hb"><a href="https://metavert.io/">metavert.io</a><i>/</i>' +
+  var crumb = el('<nav id="hb-crumb" class="hb"><a href="https://ericeisaman/">ericeisaman</a><i>/</i>' +
     '<a href="' + INDEX + '"><span class="mid">Houdini &times; Blender &times; WebGPU</span><span class="short"></span></a><i>/</i><b>' + cfg.title + '</b></nav>');
   var mb = Math.round(cfg.bytes / 1e6);
   var load = el('<div id="hb-load" class="hb"><small>Houdini &rarr; Blender &rarr; three.js WebGPU</small><h1>' + cfg.title + '</h1>' +
