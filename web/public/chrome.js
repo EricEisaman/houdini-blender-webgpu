@@ -80,7 +80,7 @@
 
   function el(html) { var d = document.createElement('div'); d.innerHTML = html; return d.firstElementChild; }
 
-  var crumb = el('<nav id="hb-crumb" class="hb"><a href="https://ericeisaman/">ericeisaman</a><i>/</i>' +
+  var crumb = el('<nav id="hb-crumb" class="hb"><a href="https://ericeisaman.github.io/scs/?app=home">ericeisaman</a><i>/</i>' +
     '<a href="' + INDEX + '"><span class="mid">Houdini &times; Blender &times; WebGPU</span><span class="short"></span></a><i>/</i><b>' + cfg.title + '</b></nav>');
   var mb = Math.round(cfg.bytes / 1e6);
   var load = el('<div id="hb-load" class="hb"><small>Houdini &rarr; Blender &rarr; three.js WebGPU</small><h1>' + cfg.title + '</h1>' +
