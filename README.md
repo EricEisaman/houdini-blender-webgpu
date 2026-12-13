@@ -295,5 +295,4 @@ If you want to use simulation output commercially, rebuild it with a Houdini lic
 
 ## More
 
-- The write-up: [Meditations on Tech](https://meditations.ericeisaman/) by the Sigma Scholar Alliance
 - Live demos: [ericeisaman/houdini-blender-threejs-webgpu.html](https://ericeisaman/houdini-blender-threejs-webgpu.html)
